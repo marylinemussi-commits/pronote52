@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Orion Direct · Portail scolaire</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/main.css" />
+  </head>
+  <body>
+    <main class="login-layout">
+      <section class="hero">
+        <header>
+          <img src="assets/logo.svg" alt="Orion Direct" />
+          <h1>Votre vie scolaire, connectée.</h1>
+          <p>
+            Accédez à vos notes, emplois du temps, devoirs et communications en un clin d'œil.
+            Inspiré par l'expérience École Directe.
+          </p>
+        </header>
+        <footer>
+          <div>
+            <h2>Orion Direct</h2>
+            <p>Le portail numérique unifié pour élèves, familles et enseignants.</p>
+          </div>
+          <ul>
+            <li>Plateforme responsive</li>
+            <li>Notifications en temps réel</li>
+            <li>Sécurité renforcée</li>
+          </ul>
+        </footer>
+      </section>
+      <section class="login-card">
+        <header>
+          <h2>Connexion</h2>
+          <p>Veuillez saisir vos identifiants Orion Direct.</p>
+        </header>
+        <form id="login-form" autocomplete="off">
+          <div class="form-field">
+            <label for="login-identifier">Identifiant</label>
+            <input
+              type="text"
+              id="login-identifier"
+              name="identifier"
+              placeholder="prenom.nom"
+              required
+            />
+          </div>
+          <div class="form-field">
+            <label for="login-password">Mot de passe</label>
+            <input
+              type="password"
+              id="login-password"
+              name="password"
+              placeholder="••••••••"
+              required
+            />
+          </div>
+          <div class="form-footer">
+            <label class="remember">
+              <input type="checkbox" id="remember" />
+              <span>Se souvenir de moi</span>
+            </label>
+            <a href="#" class="link">Mot de passe oublié ?</a>
+          </div>
+          <button type="submit" class="primary-btn">Se connecter</button>
+        </form>
+        <div id="login-feedback" class="feedback" role="alert" aria-live="polite"></div>
+        <button type="button" class="secondary-btn" id="show-demo">
+          Voir les accès de démonstration
+        </button>
+      </section>
+    </main>
+
+    <dialog id="credentials-modal">
+      <article>
+        <header>
+          <h3>Accès de démonstration</h3>
+          <button type="button" id="close-modal" aria-label="Fermer">×</button>
+        </header>
+        <table>
+          <thead>
+            <tr>
+              <th>Rôle</th>
+              <th>Identifiant</th>
+              <th>Mot de passe</th>
+            </tr>
+          </thead>
+          <tbody id="credentials-body"></tbody>
+        </table>
+      </article>
+    </dialog>
+
+    <script type="module" src="data/users.js"></script>
+    <script type="module" src="js/app.js"></script>
+  </body>
+</html>
+

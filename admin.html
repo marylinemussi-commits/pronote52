@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Orion Direct · Administration</title>
+    <link rel="stylesheet" href="../css/dashboard.css" />
+  </head>
+  <body>
+    <aside class="sidebar">
+      <div class="brand">
+        <img src="../assets/logo.svg" alt="Orion Direct" />
+        <span id="role-badge">Administration</span>
+      </div>
+      <nav></nav>
+      <footer>
+        <button id="logout-btn" class="logout-btn">Se déconnecter</button>
+      </footer>
+    </aside>
+    <section class="app-shell">
+      <header class="topbar">
+        <h1 id="role-title">Administration</h1>
+        <div class="user-info">
+          <div class="avatar" id="user-avatar"></div>
+          <div id="user-name"></div>
+        </div>
+      </header>
+      <main class="dashboard" id="dashboard-root"></main>
+    </section>
+    <script type="module">
+      import { initDashboard } from "../js/dashboard.js";
+      initDashboard("ADMIN");
+    </script>
+  </body>
+</html>
+
